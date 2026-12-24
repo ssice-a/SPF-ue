@@ -1,0 +1,12 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+__pycache__/
+*.py[cod]
+*.zip
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
