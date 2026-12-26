@@ -1,9 +1,9 @@
 {
 	"FileVersion": 3,
-	"Version": 1,
-	"VersionName": "0.1.0-wip",
-	"FriendlyName": "SPF UE 5.4 Toolkit (WIP)",
-	"Description": "Authoring companion editor plugin for Silver Palace Framework (SPF).",
+	"Version": 3,
+	"VersionName": "0.3.0",
+	"FriendlyName": "SPF UE 5.4 Toolkit",
+	"Description": "Streamlined UE 5.4 authoring companion for Silver Palace Framework (SPF): right-click asset binding, native enum dropdowns, viewport attachment stage, Pre-Cook Audit & F10 hot-sync.",
 	"Category": "Modding",
 	"CreatedBy": "ssice-a",
 	"CreatedByURL": "https://github.com/ssice-a/SPF-ue",
@@ -13,11 +13,15 @@
 	"EngineVersion": "5.4.0",
 	"CanContainContent": true,
 	"IsBetaVersion": true,
-	"IsExperimentalVersion": true,
+	"IsExperimentalVersion": false,
 	"Installed": false,
 	"Plugins": [
 		{
 			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorScriptingUtilities",
 			"Enabled": true
 		}
 	]
